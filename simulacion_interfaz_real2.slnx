@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="app_simulacion/app_simulacion.csproj" />
+  <Project Path="Class_simulacion/Class_simulacion.csproj" />
+  <Project Path="simulacion_interfaz_real2/simulacion_interfaz_real2.csproj" />
+</Solution>
